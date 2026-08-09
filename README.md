@@ -31,16 +31,57 @@ tools/subset_fonts.py      字型子集化腳本
 
 ---
 
-## 部署
+## 線上網址
 
-網站是純靜態檔案,把 `site/` 內容上傳到任何主機即可,無需資料庫或後端:
+| | 網址 |
+|---|---|
+| 中文版 | <https://kuo0121-pixel.github.io/teyuo/> |
+| 英文版 | <https://kuo0121-pixel.github.io/teyuo/en/> |
+| 倉庫 | <https://github.com/kuo0121-pixel/teyuo> |
 
-- **Cloudflare Pages / GitHub Pages / Netlify**(免費,建議):直接指向 `site/` 目錄
-- **傳統虛擬主機 FTP**:把 `site/` 內所有檔案上傳到網站根目錄
+## 部署方式
+
+目前由 **GitHub Pages 從 `gh-pages` 分支發佈**。網站本體在 `site/`,
+而 Pages 從分支發佈時只接受倉庫根目錄或 `/docs`,因此用 `git subtree`
+把 `site/` 推成 `gh-pages` 分支的根目錄——如此專案結構(site / archive / tools)
+不必為了配合 Pages 而打亂。
+
+### 更新網站
+
+改完 `site/` 內容後:
+
+```bash
+git add -A && git commit -m "更新內容"
+git push origin main                              # 原始碼
+git subtree push --prefix site origin gh-pages    # 部署網站
+```
+
+第二行是實際讓線上網站更新的指令,別漏掉。
+
+### 改用自動部署(選用)
+
+`.github/workflows/pages.yml` 已備妥 GitHub Actions 部署流程,可省去手動 subtree push。
+啟用需要 token 具備 `workflow` 權限(建立倉庫時的 OAuth token 沒有):
+
+```bash
+gh auth refresh -s workflow      # 重新授權,會再給一次裝置驗證碼
+git add .github && git commit -m "啟用 Actions 部署" && git push
+```
+
+推上去後到 Settings > Pages 把 Source 改成 "GitHub Actions" 即可,
+之後每次 push 到 main 就自動部署。
+
+### 其他主機
+
+網站是純靜態檔案,把 `site/` 內容丟到任何主機都能跑:
+Cloudflare Pages、Netlify,或傳統虛擬主機 FTP 都可以。
 
 > **網域注意**:舊網域 `teyuo.com` 已被無關的境外網站占用,不可再使用,
 > 名片與型錄上的舊網址亦應更新。建議改用 `teyuo.com.tw`(公司曾持有,現況待查)
 > 或 `teyuo.tw` / `teyuopisces.com`。
+>
+> 自訂網域設定後,記得把 12 頁 head 內標記 `TODO-canonical` 的 hreflang
+> 改成絕對網址,並補上 canonical(目前是相對路徑,Google 可能忽略)。
 
 ---
 
