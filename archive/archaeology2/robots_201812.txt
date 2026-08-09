@@ -1,0 +1,14 @@
+User-agent: *
+Disallow: /webadmin
+Disallow: /x
+Disallow: /whocome
+Disallow: /manager
+Disallow: /wsd
+Disallow: /seoresource
+Disallow: /wbak
+Disallow: /dmg
+Disallow: /dealer
+Disallow: /log
+
+User-agent: Googlebot
+Allow:/webadmin/webtech_lib/assets/

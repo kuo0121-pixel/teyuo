@@ -1,0 +1,107 @@
+a{text-decoration: none;}
+
+.top_new{width:100%;}
+.top_in{width:1003px; margin:40px auto;}
+.top_logo{float:left;}
+.top_menu{float:left;}
+.top_search{float:right; margin-top:25px;}
+
+#panel_31 .web_menu ul.navigation{  width: 770px;}
+#panel_31 .web_menu{height: 60px;  padding-top: 20px;}
+
+.web_search002{ background: #000 url(http://web.archive.org/web/20180826071252im_/http://60.249.71.6/~webtech2/web/201500126/archive/image/customization/btn_search1_WH.png) no-repeat 3% 50%;}
+
+
+/*至頂TOP*/
+.footer_top{display:none;}
+
+/*頁尾*/
+.footer_map_001{padding-top:30px;  padding-bottom: 0px;}
+.footer{margin-top: 100px;padding-bottom: 30px;margin-bottom: 0px;}
+.footer_map_001 .webfont_title, .footer_map_001 .webfont_title a{  width: 120px;}
+.footer_map_001 .webfont_title a{  padding-left:0px; text-align: left;}
+.footer{margin-top: -20px;}
+.footer_map_001 .sub_split{display:none;}
+.footer_link{margin: 15px auto auto; }
+
+/*頁尾次選單*/
+.footer_map_001 .webfont_topfooter{display:none;}
+
+/*版權
+.copyright_desc{margin-left: 275px;}
+.web_count_desc{margin-left: 314px; margin-top:5px;}*/
+
+.copyright_desc a:hover{color:#6f6f6f;}
+
+/*社群*/
+.footer_link .left_content{float: right;}
+.web_community{margin-right:0px;}
+
+
+/*-----內頁-----*/
+
+.topmenu_panel{display:none;}
+
+/*頁尾*/
+.panel_footer{background:#EAEAEA;  margin-bottom: 0px;}
+
+/*選單*/
+#panel_11 .web_menu_contener {border-top: 1px #1d1d1d solid;}
+
+/*搜尋*/
+#panel_7 .panel_function{top:40px;}
+
+/*電子表單*/
+.customized_columns .css-table .th{font-family:微軟正黑體;font-size:13px;}
+.layout_full .customized_columns .css-table .td input[type="text"], .layout_full .customized_columns .css-table .td textarea{font-family:微軟正黑體;}
+.layout_full .customized_columns .css-table .address_city, .layout_full .customized_columns .css-table .address_town{font-family:微軟正黑體;}
+.layout_full .customized_columns .css-table .td .pre_name{font-family:微軟正黑體;}
+.btn_area .btn a{font-family:微軟正黑體;}
+
+@media (max-width: 768px) {
+/* 大圖形像*/
+.navbar-brand{padding-top:20px}
+.navbar-default .navbar-toggle{margin-top:15px}
+#flexHome  h1{font-size:28px  !important}
+
+/* 選單 */
+.navbar-nav{margin:0}
+
+/* 最新消息*/
+.news-section{padding:50px 30px}
+
+/* 聯絡我們*/
+.contact-section{padding:50px 30px}
+
+
+/* 關於我們 */
+.about-section{padding:50px 25px}
+.about-section .item-text{padding:30px}
+
+/* 過場圖片*/
+.RWDparalaxSlice .paralaxText blockquote{font-size:28px}
+
+
+/*----- 內頁 -----*/
+.layoutlist_3 .list_subject{margin-top:20px !important}
+}
+/*
+     FILE ARCHIVED ON 07:12:52 Aug 26, 2018 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 08:31:54 Aug 09, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.462
+  exclusion.robots: 0.04
+  exclusion.robots.policy: 0.029
+  esindex: 0.008
+  cdx.remote: 37.646
+  LoadShardBlock: 74.268 (3)
+  PetaboxLoader3.datanode: 84.665 (4)
+  PetaboxLoader3.resolve: 61.848 (2)
+  load_resource: 125.64
+*/

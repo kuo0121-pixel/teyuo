@@ -1,0 +1,220 @@
+<html>
+<head>
+<title>Buyer Contact Info.</title>
+<meta http-equiv="Content-Type" content="text/html; charset=big5">
+<script language="JavaScript">
+<!--
+<!--
+function MM_reloadPage(init) {  //reloads the window if Nav4 resized
+  if (init==true) with (navigator) {if ((appName=="Netscape")&&(parseInt(appVersion)==4)) {
+    document.MM_pgW=innerWidth; document.MM_pgH=innerHeight; onresize=MM_reloadPage; }}
+  else if (innerWidth!=document.MM_pgW || innerHeight!=document.MM_pgH) location.reload();
+}
+MM_reloadPage(true);
+// -->
+
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.0
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && document.getElementById) x=document.getElementById(n); return x;
+}
+
+function MM_nbGroup(event, grpName) { //v3.0
+  var i,img,nbArr,args=MM_nbGroup.arguments;
+  if (event == "init" && args.length > 2) {
+    if ((img = MM_findObj(args[2])) != null && !img.MM_init) {
+      img.MM_init = true; img.MM_up = args[3]; img.MM_dn = img.src;
+      if ((nbArr = document[grpName]) == null) nbArr = document[grpName] = new Array();
+      nbArr[nbArr.length] = img;
+      for (i=4; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+        if (!img.MM_up) img.MM_up = img.src;
+        img.src = img.MM_dn = args[i+1];
+        nbArr[nbArr.length] = img;
+    } }
+  } else if (event == "over") {
+    document.MM_nbOver = nbArr = new Array();
+    for (i=1; i < args.length-1; i+=3) if ((img = MM_findObj(args[i])) != null) {
+      if (!img.MM_up) img.MM_up = img.src;
+      img.src = (img.MM_dn && args[i+2]) ? args[i+2] : args[i+1];
+      nbArr[nbArr.length] = img;
+    }
+  } else if (event == "out" ) {
+    for (i=0; i < document.MM_nbOver.length; i++) {
+      img = document.MM_nbOver[i]; img.src = (img.MM_dn) ? img.MM_dn : img.MM_up; }
+  } else if (event == "down") {
+    if ((nbArr = document[grpName]) != null)
+      for (i=0; i < nbArr.length; i++) { img=nbArr[i]; img.src = img.MM_up; img.MM_dn = 0; }
+    document[grpName] = nbArr = new Array();
+    for (i=2; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+      if (!img.MM_up) img.MM_up = img.src;
+      img.src = img.MM_dn = args[i+1];
+      nbArr[nbArr.length] = img;
+  } }
+}
+//-->
+</script>
+</head>
+<body bgcolor="#660099" text="#FFFFFF" onLoad="MM_preloadImages('Navc.png','Navo.png','Navc2.png','Navo2.png','Navc3.png','Navo3.png','Navc4.png','Navo4.png','Navc5.png','Navo5.png')">
+<script language="vbscript">
+Sub button_OnClick
+ Dim name,company,tel,fax,mail
+  if reg.name.value=Empty THEN
+   MsgBox"Please fill in your name!"
+   focusto(0)
+   Exit Sub
+  End if
+  if reg.company.value=Empty THEN
+   MsgBox"Please fill in your company!"
+   focusto(1)
+   Exit Sub
+  End if
+  if reg.tel.value=Empty THEN
+   MsgBox"Please fill in your phone number!"
+   focusto(5)
+   Exit Sub
+  End if
+  if reg.fax.value=Empty THEN
+   MsgBox"Please fill in your fax number!"
+   focusto(6)
+   Exit Sub
+  End if
+  if reg.mail.value=Empty THEN
+   MsgBox"Please fill in your e-mail!"
+   focusto(7)
+   Exit Sub
+  End if
+  if InStr(reg.mail.value,"@")=0 THEN
+   MsgBox"Your e-mail address need @ mark!"
+   focusto(7)
+   Exit Sub
+  End if
+ reg.submit
+End Sub
+Sub focusto(x)
+ document.reg.elements(x).focus()
+End Sub
+</SCRIPT>
+<p>&nbsp;</p>
+<p><a href="index.htm" target="_top"><img src="Title.png" width="468" height="80" border="0"></a> 
+</p>
+<p>&nbsp;</p>
+<table border="0" cellpadding="0" cellspacing="0">
+  <tr> 
+    <td><a href="profile.htm" onClick="MM_nbGroup('down','group1','Nav','Navc.png',1)" onMouseOver="MM_nbGroup('over','Nav','Navo.png','',1)" onMouseOut="MM_nbGroup('out')" target="_top"><img name="Nav" src="Nav.png" border="0" onLoad="" width="146" height="26"></a></td>
+    <td><a href="nov.htm" onClick="MM_nbGroup('down','group1','Nav2','Navc2.png',1)" onMouseOver="MM_nbGroup('over','Nav2','Navo2.png','',1)" onMouseOut="MM_nbGroup('out')" target="_top"><img name="Nav2" src="Nav2.png" border="0" onLoad="" width="146" height="26"></a></td>
+    <td><a href="product.htm" onClick="MM_nbGroup('down','group1','Nav3','Navc3.png',1)" onMouseOver="MM_nbGroup('over','Nav3','Navo3.png','',1)" onMouseOut="MM_nbGroup('out')" target="_top"><img name="Nav3" src="Nav3.png" border="0" onLoad=""></a></td>
+    <td><a href="accessories.htm" onClick="MM_nbGroup('down','group1','Nav4','Navc4.png',1)" onMouseOver="MM_nbGroup('over','Nav4','Navo4.png','',1)" onMouseOut="MM_nbGroup('out')" target="_top"><img name="Nav4" src="Nav4.png" border="0" onLoad=""></a></td>
+    <td><a href="contact.htm" onClick="MM_nbGroup('down','group1','Nav5','Navc5.png',1)" onMouseOver="MM_nbGroup('over','Nav5','Navo5.png','',1)" onMouseOut="MM_nbGroup('out')" target="_top"><img name="Nav5" src="Nav5.png" border="0" onLoad=""></a></td>
+  </tr>
+</table>
+<div id="Layer2" style="position:absolute; left:499px; top:96px; width:49px; height:49px; z-index:2; overflow: hidden"><a href="mailto:philipshsu@yahoo.com"><img src="Mail.png" width="49" height="49" border="0"></a></div>
+<div id="Layer1" style="position:absolute; left:496px; top:9px; width:261px; height:137px; z-index:1; overflow: hidden"> 
+  <p align="center"><font face="Times New Roman" size="3"><b>No.14, Lane 180, 
+    Wu Hwa St., </b></font></p>
+  <p align="center"><b><font face="Times New Roman" size="3">San Chung, Taipei 
+    Taiwan 241 R.O.C.</font></b></p>
+  <p align="center"><b><font face="Times New Roman" size="3">Tel: 886-2-28576467</font></b></p>
+  <p align="center"><b><font face="Times New Roman" size="3">Fax: 886-2-28577972</font></b></p>
+</div>
+<p align="center"><font face="Times New Roman, Times, serif" size="5" color="#FFFF00"><b><i><font color="#CCFF33" size="6" face="Times New Roman">Buyer 
+  Contact Info.</font></i></b></font></p>
+<form name="reg" method="post" action="contact.asp">
+  <table width="600" border="0" align="center">
+    <tr> 
+      <td> 
+        <div align="right"><font color="#00FFFF"><b><font face="Arial" size="3">Name 
+          : </font> </b></font></div>
+      </td>
+      <td><b><font face="Arial" size="3" color="#00FFFF"> 
+        <input type="text" name="name" size="40" maxlength="40">
+        *</font></b></td>
+    </tr>
+    <tr> 
+      <td> 
+        <div align="right"><font color="#00FFFF"><b><font face="Arial" size="3">Company 
+          : </font></b></font></div>
+      </td>
+      <td><b><font face="Arial" size="3" color="#00FFFF"> 
+        <input type="text" name="company" size="40" maxlength="40">
+        * </font></b></td>
+    </tr>
+    <tr> 
+      <td> 
+        <div align="right"><font color="#00FFFF"><b><font face="Arial" size="3">Address 
+          : </font></b></font></div>
+      </td>
+      <td><b><font face="Arial" size="3" color="#00FFFF"> 
+        <input type="text" name="address1" size="60" maxlength="60">
+        </font></b></td>
+    </tr>
+    <tr> 
+      <td> 
+        <div align="right"><font color="#00FFFF"><b><font face="Arial" size="3">Address 
+          : </font></b></font></div>
+      </td>
+      <td><b><font face="Arial" size="3" color="#00FFFF"> 
+        <input type="text" name="address2" size="60" maxlength="60">
+        </font></b></td>
+    </tr>
+    <tr> 
+      <td> 
+        <div align="right"><font color="#00FFFF"><b><font face="Arial" size="3">Zip/Postal 
+          Code : </font></b></font></div>
+      </td>
+      <td><b><font face="Arial" size="3" color="#00FFFF"> 
+        <input type="text" name="zip" size="15" maxlength="15">
+        </font></b></td>
+    </tr>
+    <tr> 
+      <td> 
+        <div align="right"><font color="#00FFFF"><b><font face="Arial" size="3">TEL 
+          : </font></b></font></div>
+      </td>
+      <td><b><font face="Arial" size="3" color="#00FFFF"> 
+        <input type="text" name="tel" size="30" maxlength="30">
+        *</font></b></td>
+    </tr>
+    <tr> 
+      <td> 
+        <div align="right"><font color="#00FFFF"><b><font face="Arial" size="3">FAX 
+          : </font></b></font></div>
+      </td>
+      <td><b><font face="Arial" size="3" color="#00FFFF"> 
+        <input type="text" name="fax" size="30" maxlength="30">
+        *</font></b></td>
+    </tr>
+    <tr> 
+      <td> 
+        <div align="right"><font color="#00FFFF"><b><font face="Arial" size="3">E-Mail 
+          : </font></b></font></div>
+      </td>
+      <td><b><font face="Arial" size="3" color="#00FFFF"> 
+        <input type="text" name="mail" size="40" maxlength="40">
+        *</font></b></td>
+    </tr>
+    <tr> 
+      <td> 
+        <div align="right"><font color="#00FFFF"><b><font face="Arial" size="3">Comments 
+          : </font></b></font></div>
+      </td>
+      <td><b><font face="Arial" size="3" color="#00FFFF"> 
+        <textarea name="comments" cols="60" rows="10"></textarea>
+        </font></b></td>
+    </tr>
+  </table>
+    
+  <div align="center">
+    <input type="button"name="button" value="Submit">
+    <input type="reset" name="reset" value="Reset">
+  </div>
+</form>
+</body>
+</html>

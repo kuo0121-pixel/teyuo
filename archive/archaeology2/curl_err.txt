@@ -1,0 +1,49 @@
+* Host web.archive.org:80 was resolved.
+* IPv6: (none)
+* IPv4: 207.241.237.3
+*   Trying 207.241.237.3:80...
+* Established connection to web.archive.org (207.241.237.3 port 80) from 192.168.50.121 port 49792 
+* using HTTP/1.x
+> GET /web/20190722052325/http://teyuo.com/ HTTP/1.1
+> Host: web.archive.org
+> User-Agent: curl/8.19.0
+> Accept: */*
+> 
+* Request completely sent off
+< HTTP/1.1 200 OK
+< Server: nginx
+< Date: Sun, 09 Aug 2026 08:31:33 GMT
+< Content-Type: text/html; charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: keep-alive
+< x-archive-orig-date: Mon, 22 Jul 2019 05:23:28 GMT
+< x-archive-orig-last-modified: Wed, 22 Jul 2015 00:04:40 GMT
+< x-archive-orig-accept-ranges: bytes
+< x-archive-orig-content-length: 51
+< x-archive-orig-vary: Accept-Encoding
+< x-archive-orig-connection: close
+< x-archive-orig-set-cookie: TS01b35c0c=01bd9282d202b647b2c3b8e8ba743b3d11495105f05bae92cc9c68d23ef9088afd4c56c05da48b8a4bf5d6394051e02b736cd46374; Path=/
+< x-archive-guessed-content-type: text/html
+< x-archive-guessed-charset: utf-8
+< memento-datetime: Mon, 22 Jul 2019 05:23:25 GMT
+< link: <http://teyuo.com/>; rel="original", <http://web.archive.org/web/timemap/link/http://teyuo.com/>; rel="timemap"; type="application/link-format", <http://web.archive.org/web/http://teyuo.com/>; rel="timegate"
+< content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+< x-archive-src: SURVEY-20190721080902-crawl838/SURVEY-20190721105449-00034.warc.gz
+< server-timing: captures_list;dur=0.331676, exclusion.robots;dur=0.025799, exclusion.robots.policy;dur=0.019354, esindex;dur=0.006947, cdx.remote;dur=16.837454, LoadShardBlock;dur=146.245812, PetaboxLoader3.datanode;dur=324.228852, PetaboxLoader3.resolve;dur=45.440544, load_resource;dur=228.350385
+< x-app-server: wwwb-app220-dc8
+< x-ts: 200
+< x-tr: 405
+< server-timing: TR;dur=0,Tw;dur=0,Tc;dur=1
+< set-cookie: wb-p-SERVER=wwwb-app220; path=/
+< X-location: All
+< X-AS: 3462
+< X-RL: 0
+< X-NA: 0
+< X-Page-Cache: MISS
+< Server-Timing: MISS
+< X-NID: Data Communication Business Group
+< Referrer-Policy: no-referrer-when-downgrade
+< Permissions-Policy: interest-cohort=()
+< 
+{ [1460 bytes data]
+* Connection #0 to host web.archive.org:80 left intact

@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin
+Disallow: /download
+Disallow: /images
+Disallow: /img
+Disallow: /pub
+Disallow: /public
+Disallow: /tmp

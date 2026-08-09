@@ -1,0 +1,207 @@
+<html>
+<head>
+<title>Product Range</title>
+<meta http-equiv="Content-Type" content="text/html; charset=big5">
+<script language="JavaScript">
+<!--
+<!--
+function MM_reloadPage(init) {  //reloads the window if Nav4 resized
+  if (init==true) with (navigator) {if ((appName=="Netscape")&&(parseInt(appVersion)==4)) {
+    document.MM_pgW=innerWidth; document.MM_pgH=innerHeight; onresize=MM_reloadPage; }}
+  else if (innerWidth!=document.MM_pgW || innerHeight!=document.MM_pgH) location.reload();
+}
+MM_reloadPage(true);
+// -->
+
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.0
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && document.getElementById) x=document.getElementById(n); return x;
+}
+
+function MM_nbGroup(event, grpName) { //v3.0
+  var i,img,nbArr,args=MM_nbGroup.arguments;
+  if (event == "init" && args.length > 2) {
+    if ((img = MM_findObj(args[2])) != null && !img.MM_init) {
+      img.MM_init = true; img.MM_up = args[3]; img.MM_dn = img.src;
+      if ((nbArr = document[grpName]) == null) nbArr = document[grpName] = new Array();
+      nbArr[nbArr.length] = img;
+      for (i=4; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+        if (!img.MM_up) img.MM_up = img.src;
+        img.src = img.MM_dn = args[i+1];
+        nbArr[nbArr.length] = img;
+    } }
+  } else if (event == "over") {
+    document.MM_nbOver = nbArr = new Array();
+    for (i=1; i < args.length-1; i+=3) if ((img = MM_findObj(args[i])) != null) {
+      if (!img.MM_up) img.MM_up = img.src;
+      img.src = (img.MM_dn && args[i+2]) ? args[i+2] : args[i+1];
+      nbArr[nbArr.length] = img;
+    }
+  } else if (event == "out" ) {
+    for (i=0; i < document.MM_nbOver.length; i++) {
+      img = document.MM_nbOver[i]; img.src = (img.MM_dn) ? img.MM_dn : img.MM_up; }
+  } else if (event == "down") {
+    if ((nbArr = document[grpName]) != null)
+      for (i=0; i < nbArr.length; i++) { img=nbArr[i]; img.src = img.MM_up; img.MM_dn = 0; }
+    document[grpName] = nbArr = new Array();
+    for (i=2; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+      if (!img.MM_up) img.MM_up = img.src;
+      img.src = img.MM_dn = args[i+1];
+      nbArr[nbArr.length] = img;
+  } }
+}
+//-->
+</script>
+</head>
+
+<body bgcolor="#660099" text="#FFFFFF" onLoad="MM_preloadImages('Navc.png','Navo.png','Navc2.png','Navo2.png','Navc3.png','Navo3.png','Navc4.png','Navo4.png','Navc5.png','Navo5.png')">
+<p>&nbsp;</p>
+<p><a href="index.htm" target="_top"><img src="Title.png" width="468" height="80" border="0"></a> 
+</p>
+<p>&nbsp;</p>
+<table border="0" cellpadding="0" cellspacing="0">
+  <tr> 
+    <td><a href="profile.htm" onClick="MM_nbGroup('down','group1','Nav','Navc.png',1)" onMouseOver="MM_nbGroup('over','Nav','Navo.png','',1)" onMouseOut="MM_nbGroup('out')" target="_top"><img name="Nav" src="Nav.png" border="0" onLoad="" width="146" height="26"></a></td>
+    <td><a href="nov.htm" onClick="MM_nbGroup('down','group1','Nav2','Navc2.png',1)" onMouseOver="MM_nbGroup('over','Nav2','Navo2.png','',1)" onMouseOut="MM_nbGroup('out')" target="_top"><img name="Nav2" src="Nav2.png" border="0" onLoad="" width="146" height="26"></a></td>
+    <td><a href="product.htm" onClick="MM_nbGroup('down','group1','Nav3','Navc3.png',1)" onMouseOver="MM_nbGroup('over','Nav3','Navo3.png','',1)" onMouseOut="MM_nbGroup('out')" target="_top"><img name="Nav3" src="Nav3.png" border="0" onLoad=""></a></td>
+    <td><a href="accessories.htm" onClick="MM_nbGroup('down','group1','Nav4','Navc4.png',1)" onMouseOver="MM_nbGroup('over','Nav4','Navo4.png','',1)" onMouseOut="MM_nbGroup('out')" target="_top"><img name="Nav4" src="Nav4.png" border="0" onLoad=""></a></td>
+    <td><a href="contact.htm" onClick="MM_nbGroup('down','group1','Nav5','Navc5.png',1)" onMouseOver="MM_nbGroup('over','Nav5','Navo5.png','',1)" onMouseOut="MM_nbGroup('out')" target="_top"><img name="Nav5" src="Nav5.png" border="0" onLoad=""></a></td>
+  </tr>
+</table>
+<div id="Layer2" style="position:absolute; left:499px; top:96px; width:49px; height:49px; z-index:2; overflow: hidden"><a href="mailto:philipshsu@yahoo.com"><img src="Mail.png" width="49" height="49" border="0"></a></div>
+<div id="Layer1" style="position:absolute; left:496px; top:9px; width:261px; height:137px; z-index:1; overflow: hidden"> 
+  <p align="center"><font size="3" face="Times New Roman"><b>No.14, Lane 180, 
+    Wu Hwa St., </b></font></p>
+  <p align="center"><font size="3" face="Times New Roman"><b>San Chung, Taipei 
+    Taiwan 241 R.O.C.</b></font></p>
+  <p align="center"><font size="3" face="Times New Roman"><b>Tel: 886-2-28576467</b></font></p>
+  <p align="center"><font size="3" face="Times New Roman"><b>Fax: 886-2-28577972</b></font></p>
+</div>
+<p align="center"><b><i><font size="6" face="Times New Roman" color="#CCFF33">Product 
+  Range</font></i></b></p>
+<DIV align=center>
+<CENTER>
+    <TABLE cellSpacing=4 cellPadding=2 border=0 width="750">
+      <TBODY> 
+      <TR> 
+        <TD colSpan=4 bgcolor="#9999FF"><font face="Arial" size="3" color="#FFFF00">Mouse 
+          pad are available in a variety of standard size &amp; shapes and we 
+          can provide a quotation for your specific requirement by reason of enviromental 
+          protection we use P.P. &amp; P.C. to save our future generations!</font></TD>
+      </TR>
+      <TR> 
+        <TD rowSpan=2 width="166" bgcolor="#FFFFFF"> 
+          <P align=center><FONT face=Arial size=2><a 
+      href="p-1b.jpg" target="_blank"><img height=160 
+      alt="p-1s.gif (10025 bytes)" 
+      src="p-1s.gif" 
+      width=160 border="2"></a></FONT></P>
+        </TD>
+        <TD vAlign=center nowrap><FONT face=Arial size=2> 
+          <P align=left><STRONG><font size="4" color="#66FFFF">Fluid Mouse Pad: 
+            </font></STRONG><BR>
+            <font size="3" color="#FFCCFF">Picture are movable<BR>
+            Multipurpose as puzzle</font></P>
+          </FONT></TD>
+        <TD rowSpan=2 width="166" bgcolor="#FFFFFF"> 
+          <P align=center><A href="p-2b.jpg" target="_blank"><FONT 
+      face=Arial size=2><IMG height=160 alt="p-2s.gif (18558 bytes)" 
+      src="p-2s.gif" 
+      width=160 border="2"></FONT></A></P>
+        </TD>
+        <TD vAlign=center nowrap><FONT face=Arial size=2><STRONG><font color="#66FFFF" size="4">Ultra 
+          Thin Mouse Pad:</font></STRONG><BR>
+          <font size="3" color="#FFCCFF">Close Touch Felling<BR>
+          Anti-Slip<BR>
+          Down Freight Cost</font></FONT></TD>
+      </TR>
+      <TR> 
+        <TD vAlign=bottom nowrap> 
+          <p><FONT face=Arial color=#ff0000 size=2><STRONG><font size="3"> </font><font face=Arial color=#ff0000 size=2><strong><font size="3">Customer's</font></strong></font></STRONG></FONT></p>
+          <p><FONT face=Arial color=#ff0000 size=2><STRONG><font size="3">Design 
+            Ref.Only</font></STRONG></FONT></p>
+        </TD>
+        <TD vAlign=bottom nowrap> 
+          <p><FONT face=Arial color=#ff0000 size=2><STRONG><font size="3">Customer's 
+            </font></STRONG></FONT></p>
+          <p><FONT face=Arial color=#ff0000 size=2><STRONG><font size="3">Design 
+            Ref.Only</font></STRONG></FONT></p>
+        </TD>
+      </TR>
+      <TR> 
+        <TD rowSpan=2 width="166" bgcolor="#FFFFFF"> 
+          <P align=center><FONT face=Arial size=2><a 
+      href="p-3b.jpg" target="_blank"><img height=160 
+      alt="p-3s.gif (18511 bytes)" 
+      src="p-3s.gif" 
+      width=160 border="2"></a></FONT></P>
+        </TD>
+        <TD rowSpan=2><FONT face=Arial size=2><STRONG><font size="4" color="#66FFFF">2D 
+          /3D Mouse Pad:</font></STRONG><BR>
+          <font size="3" color="#FFCCFF">Magical Sight For 2D/ 3D Picture<BR>
+          Nice View Image Actively<BR>
+          All New Visual Field</font></FONT></TD>
+        <TD rowSpan=2 width="166" bgcolor="#FFFFFF"> 
+          <P align=center><FONT face=Arial size=2><A 
+      href="p-4b.jpg" target="_blank"><IMG height=160 
+      alt="p-4s.gif (14417 bytes)" 
+      src="p-4s.gif" 
+      width=160 border="2"></A></FONT></P>
+        </TD>
+        <TD vAlign=center nowrap><FONT face=Arial size=2><STRONG><font size="4" color="#66FFFF">Document 
+          Mouse Pad:</font></STRONG><BR>
+          <font color="#FFCCFF" size="3">Slip Be Lifted Up For Memo<BR>
+          Easy Note Your Requirement<BR>
+          2 In 1 Function</font></FONT></TD>
+      </TR>
+      <TR> 
+        <TD vAlign=bottom nowrap> 
+          <p><FONT face=Arial color=#ff0000 size=2><STRONG><font size="3">Customer's 
+            </font></STRONG></FONT></p>
+          <p><FONT face=Arial color=#ff0000 size=2><STRONG><font size="3">Design 
+            Ref.Only</font></STRONG></FONT></p>
+        </TD>
+      </TR>
+      <TR> 
+        <TD rowSpan=2 width="166" bgcolor="#FFFFFF"> 
+          <P align=center><A href="p-5b.jpg" target="_blank"><font 
+      face=Arial size=2><img height=160 alt="p-5s.gif (17813 bytes)" 
+      src="p-5s.gif" 
+      width=160 border="2"></font></A></P>
+        </TD>
+        <TD><FONT face=Arial size=2><STRONG><font size="4" color="#66FFFF">Photo 
+          Mouse Pad:</font></STRONG><BR>
+          <font size="3" color="#FFCCFF">Moving Mouse With Romantic Photo<BR>
+          Design Mouse Pad Your Own With Photo</font></FONT></TD>
+        <td rowspan=2 width="166" bgcolor="#FFFFFF"> 
+          <p align=center><font face=Arial size=2><a 
+      href="p-6b.jpg" target="_blank"><img height=100 
+      alt="p-6s.gif" 
+      src="p-6s.gif" 
+      width=160 border="2"></a></font></p>
+        </td>
+        <td rowspan=2><font face=Arial size=2><strong><font size="4" color="#66FFFF">TARGET:</font></strong><br>
+          </font></td>
+      </TR>
+      <TR> 
+        <TD vAlign=bottom nowrap> 
+          <p><FONT face=Arial color=#ff0000 size=2><STRONG><font size="3">Customer's 
+            </font></STRONG></FONT></p>
+          <p><FONT face=Arial color=#ff0000 size=2><STRONG><font size="3">Design 
+            Ref.Only</font></STRONG></FONT></p>
+        </TD>
+      </TR>
+      </TBODY> 
+    </TABLE>
+  </CENTER></DIV>
+</body>
+</html>

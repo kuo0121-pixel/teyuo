@@ -1,0 +1,26 @@
+# 作業系統
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# 編輯器
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python(字型子集化工具)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 原始字型檔(數十 MB,不進版控;子集化後的 woff2 才是網站需要的)
+tools/fonts-src/
+*.ttf
+*.otf
+
+# 暫存
+*.log
+*.tmp
